@@ -1,4 +1,4 @@
-module github.com/ipfs/go-log/v2
+module github.com/Diveshypatil/go-log
 
 go 1.25
 
