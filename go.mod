@@ -1,4 +1,4 @@
-module github.com/Diveshypatil/go-log
+module github.com/Diveshypatil/go-log/v2
 
 go 1.25
 
